@@ -1,0 +1,15 @@
+services:
+  ai-backend:
+    build: .
+    container_name: nusatrip_ai_service
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    restart: unless-stopped
+    # Healthcheck to ensure the service is responsive
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

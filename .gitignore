@@ -1,0 +1,36 @@
+# Python bytecode and runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+.python-version
+
+# Environment Variables (Critical for Security)
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor configurations
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution and Packaging
+dist/
+build/
+*.egg-info/
+
+# Operating System metadata
+.DS_Store
+Thumbs.db
